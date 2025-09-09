@@ -1,0 +1,301 @@
+Date of Visit,Patient ID,Provider ID,Department ID,Diagnosis ID,Procedure ID,Insurance ID,Service Type,Treatment Cost,Medication Cost,Follow-Up Visit Date,Patient Satisfaction Score,Referral Source,Emergency Visit,Payment Status,Discharge Date,Admitted Date,Room Type,Insurance Coverage,Room Charges(daily rate)
+4/15/2025,65,1,4,3,4,2,Outpatient,418,84,,6,Physician Referral,No,Paid,4/17/2025,4/15/2025,Private Room,386.4,50
+4/15/2025,1687,2,2,2,3,3,Inpatient,563,95,5/8/2025,9,Self-Referral,No,Paid,,,,460.6,0
+4/15/2025,3519,5,4,2,3,3,Inpatient,460,152,4/26/2025,6,Self-Referral,No,Paid,,,,428.4,0
+4/15/2025,4795,1,2,5,2,3,Inpatient,287,142,5/7/2025,7,Self-Referral,No,Paid,,,,300.3,0
+4/15/2025,2845,4,4,5,3,2,Inpatient,296,144,,5,Self-Referral,No,Paid,4/17/2025,4/15/2025,Private Room,343.0,50
+4/15/2025,4709,2,4,2,3,1,Emergency,606,46,5/5/2025,8,Emergency,No,Paid,,,,456.4,0
+4/15/2025,3758,3,2,3,4,2,Emergency,354,122,,2,Self-Referral,No,Paid,4/17/2025,4/15/2025,Private Room,368.2,50
+4/15/2025,1390,2,4,3,1,2,Emergency,316,39,5/11/2025,2,Self-Referral,No,Paid,,,,248.5,0
+4/15/2025,3434,5,3,4,4,2,Emergency,240,79,5/1/2025,8,Physician Referral,No,Paid,,,,223.3,0
+4/15/2025,1830,3,4,5,3,3,Outpatient,334,187,,6,Emergency,No,Paid,4/21/2025,4/15/2025,General Ward,371.7,10
+4/16/2025,1826,2,5,5,2,3,Emergency,89,102,5/13/2025,2,Emergency,No,Paid,,,,133.7,0
+4/16/2025,542,3,2,5,1,2,Outpatient,752,25,4/25/2025,6,Physician Referral,No,Paid,,,,543.9,0
+4/16/2025,4459,2,4,2,3,3,Inpatient,866,183,4/25/2025,8,Emergency,No,Paid,,,,734.3,0
+4/16/2025,3408,4,4,2,3,3,Outpatient,891,131,5/10/2025,6,Emergency,No,Paid,,,,715.4,0
+4/16/2025,3361,4,2,2,2,1,Emergency,446,158,5/15/2025,9,Physician Referral,No,Paid,,,,422.8,0
+4/16/2025,1515,4,1,3,2,2,Emergency,270,196,5/10/2025,6,Emergency,No,Paid,,,,326.2,0
+4/16/2025,2305,2,3,2,3,2,Emergency,732,133,4/26/2025,3,Self-Referral,No,Paid,,,,605.5,0
+4/16/2025,982,3,3,4,3,3,Inpatient,660,103,,9,Self-Referral,No,Paid,4/18/2025,4/16/2025,General Ward,541.1,10
+4/16/2025,4942,4,4,2,4,2,Inpatient,496,175,,10,Self-Referral,No,Paid,4/19/2025,4/16/2025,Private Room,504.7,50
+4/16/2025,245,1,2,3,5,2,Emergency,331,41,,5,Physician Referral,No,Paid,4/24/2025,4/16/2025,Private Room,295.4,50
+4/17/2025,2862,1,5,5,2,2,Inpatient,158,103,,6,Emergency,No,Paid,4/25/2025,4/17/2025,Semi-Private Room,203.7,30
+4/17/2025,277,4,4,4,2,2,Outpatient,567,66,,4,Emergency,No,Paid,4/21/2025,4/17/2025,Private Room,478.1,50
+4/17/2025,4168,4,3,3,4,3,Outpatient,640,121,4/30/2025,3,Emergency,No,Paid,,,,532.7,0
+4/17/2025,302,5,4,1,1,1,Outpatient,151,99,,10,Emergency,No,Paid,4/26/2025,4/17/2025,Private Room,210.0,50
+4/17/2025,2256,1,2,5,1,3,Outpatient,404,44,,5,Physician Referral,No,Paid,4/25/2025,4/17/2025,Private Room,348.6,50
+4/17/2025,1732,1,5,2,1,1,Emergency,640,110,4/24/2025,3,Emergency,No,Paid,,,,525.0,0
+4/17/2025,888,4,1,3,2,2,Emergency,984,86,,2,Physician Referral,No,Paid,4/18/2025,4/17/2025,Private Room,784.0,50
+4/17/2025,4720,5,5,1,5,2,Outpatient,77,179,5/9/2025,6,Self-Referral,No,Paid,,,,179.2,0
+4/17/2025,3623,3,4,3,5,2,Outpatient,626,164,5/10/2025,8,Physician Referral,No,Paid,,,,553.0,0
+4/17/2025,2952,5,3,2,4,2,Emergency,375,59,,3,Emergency,No,Paid,4/25/2025,4/17/2025,General Ward,310.8,10
+4/18/2025,2258,5,2,3,1,2,Inpatient,935,49,,6,Physician Referral,No,Paid,4/19/2025,4/18/2025,Semi-Private Room,709.8,30
+4/18/2025,2909,1,4,1,1,2,Outpatient,510,78,5/2/2025,9,Emergency,No,Paid,,,,411.6,0
+4/18/2025,1273,4,1,3,3,2,Inpatient,881,47,4/30/2025,1,Physician Referral,No,Paid,,,,649.6,0
+4/18/2025,3221,4,2,4,4,1,Emergency,143,66,,3,Emergency,No,Paid,4/22/2025,4/18/2025,Semi-Private Room,167.3,30
+4/18/2025,923,4,2,4,4,3,Outpatient,147,136,4/26/2025,2,Self-Referral,No,Paid,,,,198.1,0
+4/18/2025,2021,5,2,2,2,2,Outpatient,389,170,,8,Self-Referral,No,Paid,4/24/2025,4/18/2025,General Ward,398.3,10
+4/18/2025,4841,5,4,1,2,2,Inpatient,424,102,,9,Physician Referral,No,Paid,4/25/2025,4/18/2025,Private Room,403.2,50
+4/18/2025,4886,2,1,1,4,2,Inpatient,275,76,,10,Self-Referral,No,Paid,4/22/2025,4/18/2025,Semi-Private Room,266.7,30
+4/18/2025,4694,3,4,1,5,1,Inpatient,679,148,,6,Emergency,No,Paid,4/26/2025,4/18/2025,General Ward,585.9,10
+4/18/2025,4080,2,2,1,4,2,Inpatient,608,48,5/4/2025,3,Self-Referral,No,Paid,,,,459.2,0
+4/19/2025,2241,3,2,1,5,3,Outpatient,846,197,5/12/2025,10,Self-Referral,No,Paid,,,,730.1,0
+4/19/2025,2453,2,3,5,2,1,Emergency,995,83,,8,Self-Referral,No,Paid,4/27/2025,4/19/2025,General Ward,761.6,10
+4/19/2025,1757,2,5,3,4,1,Inpatient,408,118,,10,Self-Referral,No,Paid,4/28/2025,4/19/2025,General Ward,375.2,10
+4/19/2025,2009,2,4,1,5,2,Inpatient,475,56,5/14/2025,7,Emergency,No,Paid,,,,371.7,0
+4/19/2025,2735,2,1,4,3,1,Emergency,545,147,4/29/2025,2,Self-Referral,No,Paid,,,,484.4,0
+4/19/2025,363,5,2,3,3,2,Outpatient,895,154,5/8/2025,7,Self-Referral,No,Paid,,,,734.3,0
+4/19/2025,4182,3,4,2,4,3,Emergency,798,109,5/16/2025,1,Physician Referral,No,Paid,,,,634.9,0
+4/19/2025,2090,2,5,2,1,3,Emergency,333,106,5/14/2025,8,Emergency,No,Paid,,,,307.3,0
+4/19/2025,594,2,4,1,4,1,Inpatient,516,83,,5,Physician Referral,No,Paid,4/25/2025,4/19/2025,Semi-Private Room,440.3,30
+4/19/2025,1070,4,5,5,2,1,Emergency,133,37,,9,Physician Referral,No,Paid,4/23/2025,4/19/2025,General Ward,126.0,10
+4/20/2025,1959,5,4,5,2,2,Emergency,96,48,,3,Physician Referral,No,Paid,4/22/2025,4/20/2025,Semi-Private Room,121.8,30
+4/20/2025,1777,1,3,3,3,1,Outpatient,682,133,,7,Self-Referral,No,Paid,4/27/2025,4/20/2025,Private Room,605.5,50
+4/20/2025,3964,4,4,5,5,3,Inpatient,357,79,5/12/2025,8,Self-Referral,No,Paid,,,,305.2,0
+4/20/2025,4413,1,3,2,3,1,Inpatient,155,73,5/9/2025,1,Physician Referral,No,Paid,,,,159.6,0
+4/20/2025,3269,2,5,1,5,3,Inpatient,126,91,,6,Emergency,No,Paid,4/23/2025,4/20/2025,General Ward,158.9,10
+4/20/2025,1552,3,2,4,4,2,Outpatient,850,168,,2,Emergency,No,Paid,4/23/2025,4/20/2025,General Ward,719.6,10
+4/20/2025,123,1,2,2,1,3,Outpatient,955,168,5/1/2025,8,Physician Referral,No,Paid,,,,786.1,0
+4/20/2025,2439,1,4,2,2,1,Outpatient,980,77,,6,Emergency,No,Paid,4/23/2025,4/20/2025,General Ward,746.9,10
+4/20/2025,1738,1,1,3,4,3,Outpatient,511,196,,3,Physician Referral,No,Paid,4/24/2025,4/20/2025,Semi-Private Room,515.9,30
+4/20/2025,876,3,4,5,3,3,Inpatient,574,55,5/8/2025,4,Self-Referral,No,Paid,,,,440.3,0
+4/21/2025,1634,4,3,4,4,1,Inpatient,75,164,5/4/2025,7,Self-Referral,No,Paid,,,,167.3,0
+4/21/2025,3559,5,3,4,1,2,Emergency,583,99,5/6/2025,9,Self-Referral,No,Paid,,,,477.4,0
+4/21/2025,1544,3,5,5,5,3,Outpatient,188,34,,10,Emergency,No,Paid,4/23/2025,4/21/2025,General Ward,162.4,10
+4/21/2025,1874,4,4,1,1,1,Emergency,663,59,5/2/2025,2,Physician Referral,No,Paid,,,,505.4,0
+4/21/2025,1837,2,5,5,3,3,Outpatient,972,100,5/1/2025,9,Emergency,No,Paid,,,,750.4,0
+4/21/2025,1278,4,1,1,1,3,Emergency,439,70,,6,Emergency,No,Paid,4/26/2025,4/21/2025,Semi-Private Room,377.3,30
+4/21/2025,1671,1,2,4,2,3,Inpatient,850,160,5/7/2025,2,Self-Referral,No,Paid,,,,707.0,0
+4/21/2025,3943,4,2,3,1,2,Inpatient,456,185,,8,Emergency,No,Paid,4/24/2025,4/21/2025,General Ward,455.7,10
+4/21/2025,3716,4,4,2,4,3,Outpatient,870,116,,4,Physician Referral,No,Paid,4/26/2025,4/21/2025,General Ward,697.2,10
+4/21/2025,4789,2,5,4,5,1,Inpatient,439,173,,8,Emergency,No,Paid,4/28/2025,4/21/2025,General Ward,435.4,10
+4/22/2025,2621,2,5,4,2,1,Outpatient,431,162,,7,Self-Referral,No,Paid,5/1/2025,4/22/2025,General Ward,422.1,10
+4/22/2025,1721,4,1,4,2,3,Emergency,792,136,5/14/2025,7,Emergency,No,Paid,,,,649.6,0
+4/22/2025,2353,3,5,2,2,2,Outpatient,292,152,,7,Physician Referral,No,Paid,4/24/2025,4/22/2025,General Ward,317.8,10
+4/22/2025,3985,2,3,1,3,1,Emergency,195,21,5/9/2025,2,Emergency,No,Paid,,,,151.2,0
+4/22/2025,3514,1,3,3,3,2,Emergency,153,134,5/7/2025,8,Physician Referral,No,Paid,,,,200.9,0
+4/22/2025,2206,3,3,3,4,2,Outpatient,836,97,5/3/2025,2,Physician Referral,No,Paid,,,,653.1,0
+4/22/2025,1324,4,4,3,5,1,Inpatient,609,112,5/9/2025,3,Self-Referral,No,Paid,,,,504.7,0
+4/22/2025,2085,1,3,1,1,1,Emergency,728,96,5/7/2025,10,Self-Referral,No,Paid,,,,576.8,0
+4/22/2025,576,1,3,5,4,2,Inpatient,683,79,,7,Self-Referral,No,Paid,5/1/2025,4/22/2025,Semi-Private Room,554.4,30
+4/22/2025,3479,3,2,5,3,3,Emergency,183,115,5/15/2025,7,Self-Referral,No,Paid,,,,208.6,0
+4/23/2025,790,4,4,3,4,2,Emergency,644,117,,7,Self-Referral,No,Paid,4/29/2025,4/23/2025,Semi-Private Room,553.7,30
+4/23/2025,1833,1,3,4,5,1,Emergency,784,75,,4,Physician Referral,No,Paid,4/29/2025,4/23/2025,Semi-Private Room,622.3,30
+4/23/2025,3600,2,1,4,4,2,Emergency,364,137,,5,Physician Referral,No,Paid,4/26/2025,4/23/2025,Private Room,385.7,50
+4/23/2025,1213,2,3,2,2,1,Outpatient,801,138,5/21/2025,7,Physician Referral,No,Paid,,,,657.3,0
+4/23/2025,1020,3,4,2,1,3,Emergency,171,57,5/10/2025,8,Physician Referral,No,Paid,,,,159.6,0
+4/23/2025,1764,2,5,2,3,3,Inpatient,414,121,5/20/2025,3,Emergency,No,Paid,,,,374.5,0
+4/23/2025,3474,5,2,2,3,3,Inpatient,233,70,5/5/2025,6,Physician Referral,No,Paid,,,,212.1,0
+4/23/2025,4583,4,2,2,5,3,Outpatient,454,188,,9,Self-Referral,No,Paid,5/2/2025,4/23/2025,General Ward,456.4,10
+4/23/2025,1725,1,4,2,5,3,Emergency,142,146,5/15/2025,10,Physician Referral,No,Paid,,,,201.6,0
+4/23/2025,4385,1,3,2,5,1,Outpatient,591,122,5/18/2025,5,Emergency,No,Paid,,,,499.1,0
+4/24/2025,4580,3,1,2,3,2,Inpatient,497,199,,4,Emergency,No,Paid,4/28/2025,4/24/2025,General Ward,494.2,10
+4/24/2025,822,3,3,2,2,3,Emergency,67,148,,9,Self-Referral,No,Paid,4/29/2025,4/24/2025,General Ward,157.5,10
+4/24/2025,2404,1,3,2,1,1,Inpatient,351,104,,4,Emergency,No,Paid,4/27/2025,4/24/2025,General Ward,325.5,10
+4/24/2025,2980,2,1,2,5,2,Outpatient,455,122,,3,Emergency,No,Paid,4/29/2025,4/24/2025,General Ward,410.9,10
+4/24/2025,2248,3,2,2,3,2,Outpatient,458,37,,7,Self-Referral,No,Paid,5/2/2025,4/24/2025,Semi-Private Room,367.5,30
+4/24/2025,1782,5,3,2,2,3,Inpatient,292,46,,5,Physician Referral,No,Paid,5/2/2025,4/24/2025,Semi-Private Room,257.6,30
+4/24/2025,4628,3,5,2,5,3,Emergency,229,111,,1,Emergency,No,Paid,5/2/2025,4/24/2025,Private Room,273.0,50
+4/24/2025,4192,2,5,2,5,2,Emergency,109,91,5/14/2025,8,Emergency,No,Paid,,,,,0
+4/24/2025,3038,4,4,2,1,2,Inpatient,376,114,5/3/2025,1,Physician Referral,No,Paid,,,,343.0,0
+4/24/2025,1905,5,4,2,1,1,Inpatient,886,95,,9,Self-Referral,No,Paid,4/30/2025,4/24/2025,General Ward,693.7,10
+4/25/2025,4349,3,1,2,4,3,Emergency,190,189,,1,Emergency,No,Paid,4/26/2025,4/25/2025,Semi-Private Room,286.3,30
+4/25/2025,3083,4,1,2,5,2,Inpatient,558,25,5/11/2025,4,Emergency,No,Paid,,,,408.1,0
+4/25/2025,3452,4,4,2,4,2,Outpatient,831,109,,10,Self-Referral,No,Paid,5/1/2025,4/25/2025,General Ward,665.0,10
+4/25/2025,1212,1,3,2,3,3,Emergency,768,99,,4,Emergency,No,Paid,5/2/2025,4/25/2025,General Ward,,10
+4/25/2025,1954,2,2,2,1,1,Emergency,135,102,,9,Physician Referral,No,Paid,5/4/2025,4/25/2025,Private Room,,50
+4/25/2025,360,1,5,2,2,1,Outpatient,469,101,,1,Emergency,No,Paid,5/3/2025,4/25/2025,Private Room,434.0,50
+4/25/2025,1029,2,1,2,5,3,Inpatient,275,171,,10,Emergency,No,Paid,5/3/2025,4/25/2025,General Ward,319.2,10
+4/25/2025,1533,4,4,2,5,1,Emergency,932,64,5/22/2025,9,Emergency,No,Paid,,,,697.2,0
+4/25/2025,1658,3,5,2,4,1,Emergency,246,90,,4,Physician Referral,No,Paid,5/2/2025,4/25/2025,Private Room,270.2,50
+4/25/2025,873,2,1,2,1,1,Emergency,678,26,,7,Physician Referral,No,Paid,4/27/2025,4/25/2025,Private Room,,50
+4/26/2025,3283,2,1,2,4,2,Inpatient,990,163,,9,Emergency,No,Paid,4/27/2025,4/26/2025,Semi-Private Room,828.1,30
+4/26/2025,1110,4,3,2,5,2,Emergency,459,145,5/25/2025,7,Physician Referral,No,Paid,,,,422.8,0
+4/26/2025,3976,5,1,2,1,1,Inpatient,242,77,5/6/2025,2,Emergency,No,Paid,,,,223.3,0
+4/26/2025,852,4,2,2,5,3,Outpatient,207,76,,6,Self-Referral,No,Paid,4/28/2025,4/26/2025,Private Room,233.1,50
+4/26/2025,786,4,1,2,1,3,Inpatient,149,189,,6,Self-Referral,No,Paid,5/2/2025,4/26/2025,General Ward,,10
+4/26/2025,556,2,2,2,5,3,Inpatient,877,130,,3,Emergency,No,Paid,4/28/2025,4/26/2025,Semi-Private Room,725.9,30
+4/26/2025,2970,4,3,2,2,1,Outpatient,759,161,,4,Self-Referral,No,Paid,4/30/2025,4/26/2025,General Ward,651.0,10
+4/26/2025,4300,1,2,2,4,3,Inpatient,853,75,5/24/2025,6,Physician Referral,No,Paid,,,,649.6,0
+4/26/2025,1537,4,5,2,1,2,Outpatient,98,31,5/23/2025,6,Emergency,No,Paid,,,,90.3,0
+4/26/2025,4443,3,1,2,4,3,Emergency,923,112,,1,Emergency,No,Paid,4/29/2025,4/26/2025,General Ward,,10
+4/27/2025,3461,4,4,2,1,3,Outpatient,956,34,,10,Emergency,No,Paid,5/3/2025,4/27/2025,Semi-Private Room,714.0,30
+4/27/2025,2895,4,4,2,1,2,Outpatient,753,27,5/5/2025,8,Emergency,No,Paid,,,,546.0,0
+4/27/2025,1202,3,2,2,1,2,Emergency,974,72,5/16/2025,9,Emergency,No,Paid,,,,,0
+4/27/2025,3795,5,3,2,5,1,Emergency,408,156,,2,Self-Referral,No,Paid,5/5/2025,4/27/2025,General Ward,401.8,10
+4/27/2025,4546,5,2,2,3,1,Inpatient,579,193,,4,Physician Referral,No,Paid,5/3/2025,4/27/2025,Semi-Private Room,561.4,30
+4/27/2025,449,5,2,2,5,1,Inpatient,584,111,,6,Self-Referral,No,Paid,4/29/2025,4/27/2025,General Ward,493.5,10
+4/27/2025,1711,1,2,2,3,1,Inpatient,188,26,5/14/2025,2,Physician Referral,No,Paid,,,,149.8,0
+4/27/2025,1982,3,5,2,5,1,Emergency,441,63,5/15/2025,7,Physician Referral,No,Paid,,,,352.8,0
+4/27/2025,882,1,5,2,3,2,Emergency,443,33,5/4/2025,6,Physician Referral,No,Paid,,,,333.2,0
+4/27/2025,3438,1,2,2,1,2,Emergency,857,94,5/25/2025,8,Physician Referral,No,Paid,,,,665.7,0
+4/28/2025,795,1,3,2,1,2,Inpatient,811,134,,7,Physician Referral,No,Paid,5/3/2025,4/28/2025,Private Room,696.5,50
+4/28/2025,4737,3,1,2,3,3,Emergency,225,111,5/25/2025,10,Emergency,No,Paid,,,,235.2,0
+4/28/2025,2333,2,4,2,3,3,Emergency,291,153,5/13/2025,1,Emergency,No,Pending,,,,310.8,0
+4/28/2025,1231,2,5,2,4,3,Outpatient,679,182,5/16/2025,10,Emergency,No,Paid,,,,602.7,0
+4/28/2025,2990,5,1,2,1,1,Outpatient,501,171,,10,Emergency,No,Paid,5/4/2025,4/28/2025,General Ward,477.4,10
+4/28/2025,2605,1,5,2,5,3,Emergency,540,92,5/11/2025,5,Self-Referral,No,Pending,,,,442.4,0
+4/28/2025,4693,5,5,2,4,1,Inpatient,753,149,5/21/2025,6,Self-Referral,No,Pending,,,,631.4,0
+4/28/2025,3160,1,5,2,3,1,Outpatient,941,198,5/14/2025,7,Emergency,No,Paid,,,,797.3,0
+4/28/2025,1423,5,2,4,5,1,Emergency,347,50,,4,Emergency,No,Pending,5/7/2025,4/28/2025,Semi-Private Room,298.9,30
+4/28/2025,2497,4,2,2,2,1,Outpatient,436,145,5/10/2025,9,Physician Referral,No,Pending,,,,406.7,0
+4/29/2025,778,3,5,3,2,3,Outpatient,72,138,,1,Physician Referral,No,Pending,5/5/2025,4/29/2025,Semi-Private Room,168.0,30
+4/29/2025,932,1,5,5,2,2,Inpatient,866,46,,3,Physician Referral,No,Paid,5/4/2025,4/29/2025,Semi-Private Room,659.4,30
+4/29/2025,4510,1,4,4,5,1,Emergency,963,129,5/12/2025,10,Emergency,No,Pending,,,,764.4,0
+4/29/2025,4773,1,1,2,3,3,Emergency,967,178,,2,Emergency,No,Pending,4/30/2025,4/29/2025,General Ward,808.5,10
+4/29/2025,4440,3,1,2,5,1,Inpatient,661,125,5/24/2025,2,Self-Referral,No,Paid,,,,550.2,0
+4/29/2025,2365,4,3,1,4,1,Inpatient,731,190,,1,Physician Referral,No,Paid,5/4/2025,4/29/2025,Semi-Private Room,665.7,30
+4/29/2025,1663,2,3,4,4,2,Inpatient,210,139,,3,Physician Referral,No,Paid,5/4/2025,4/29/2025,Semi-Private Room,265.3,30
+4/29/2025,2294,3,3,4,2,1,Emergency,74,101,5/19/2025,10,Self-Referral,No,Paid,,,,122.5,0
+4/29/2025,3697,4,2,3,3,2,Outpatient,367,71,5/16/2025,5,Physician Referral,No,Paid,,,,306.6,0
+4/29/2025,4170,5,2,5,4,3,Emergency,299,33,,6,Physician Referral,No,Pending,5/5/2025,4/29/2025,General Ward,239.4,10
+4/30/2025,3879,1,4,3,1,1,Emergency,189,39,,8,Emergency,No,Paid,5/7/2025,4/30/2025,Private Room,194.6,50
+4/30/2025,961,1,2,3,1,2,Inpatient,580,137,,4,Self-Referral,No,Pending,5/4/2025,4/30/2025,Semi-Private Room,522.9,30
+4/30/2025,3278,2,3,3,2,1,Inpatient,60,71,,1,Self-Referral,No,Paid,5/7/2025,4/30/2025,General Ward,98.7,10
+4/30/2025,1583,5,5,5,2,1,Inpatient,940,120,5/8/2025,9,Physician Referral,No,Pending,,,,742.0,0
+4/30/2025,3504,4,3,3,2,1,Emergency,507,59,,3,Self-Referral,No,Pending,5/5/2025,4/30/2025,General Ward,403.2,10
+4/30/2025,4169,5,4,4,4,2,Inpatient,351,87,,8,Physician Referral,No,Paid,5/6/2025,4/30/2025,Private Room,341.6,50
+4/30/2025,4238,5,5,5,3,3,Inpatient,463,63,5/7/2025,4,Physician Referral,No,Paid,,,,368.2,0
+4/30/2025,3574,2,2,2,2,2,Outpatient,777,153,,3,Emergency,No,Paid,5/4/2025,4/30/2025,General Ward,658.0,10
+4/30/2025,223,4,5,1,5,3,Outpatient,829,106,5/16/2025,3,Emergency,No,Paid,,,,654.5,0
+4/30/2025,4398,2,4,1,2,2,Inpatient,674,139,5/18/2025,4,Physician Referral,No,Paid,,,,569.1,0
+5/1/2025,186,4,2,4,4,2,Outpatient,643,76,5/16/2025,4,Self-Referral,No,Paid,,,,503.3,0
+5/1/2025,2059,3,1,1,3,3,Emergency,659,91,,7,Self-Referral,No,Pending,5/9/2025,5/1/2025,Private Room,560.0,50
+5/1/2025,2796,3,3,1,2,3,Outpatient,495,177,5/30/2025,2,Emergency,No,Pending,,,,470.4,0
+5/1/2025,1643,1,3,1,1,3,Inpatient,767,71,5/18/2025,8,Physician Referral,No,Pending,,,,586.6,0
+5/1/2025,1341,2,4,2,2,2,Emergency,262,30,5/8/2025,2,Physician Referral,No,Pending,,,,204.4,0
+5/1/2025,875,3,4,1,2,3,Emergency,675,194,,1,Emergency,No,Pending,5/10/2025,5/1/2025,Semi-Private Room,629.3,30
+5/1/2025,3016,5,3,3,3,1,Outpatient,572,24,,8,Physician Referral,No,Paid,5/3/2025,5/1/2025,General Ward,424.2,10
+5/1/2025,3709,5,5,4,5,1,Inpatient,159,150,,4,Emergency,No,Paid,5/5/2025,5/1/2025,Semi-Private Room,237.3,30
+5/1/2025,725,3,1,4,2,1,Inpatient,801,162,,6,Physician Referral,No,Pending,5/9/2025,5/1/2025,Private Room,709.1,50
+5/1/2025,1542,2,1,4,2,1,Outpatient,750,149,5/27/2025,1,Self-Referral,No,Pending,,,,629.3,0
+5/2/2025,2624,1,4,2,4,3,Outpatient,847,21,5/18/2025,3,Emergency,No,Paid,,,,607.6,0
+5/2/2025,4906,5,4,2,3,3,Outpatient,831,193,5/27/2025,7,Physician Referral,No,Paid,,,,716.8,0
+5/2/2025,3376,1,5,1,4,1,Inpatient,700,113,,7,Physician Referral,No,Paid,5/10/2025,5/2/2025,General Ward,576.1,10
+5/2/2025,2195,5,4,3,2,3,Outpatient,662,146,5/31/2025,8,Emergency,No,Paid,,,,565.6,0
+5/2/2025,2734,4,1,1,2,1,Outpatient,885,145,,2,Physician Referral,No,Pending,5/11/2025,5/2/2025,General Ward,728.0,10
+5/2/2025,2448,3,3,4,1,2,Outpatient,266,60,,7,Physician Referral,No,Pending,5/5/2025,5/2/2025,Private Room,263.2,50
+5/2/2025,2680,2,1,3,4,3,Inpatient,815,49,,4,Physician Referral,No,Paid,5/3/2025,5/2/2025,Semi-Private Room,625.8,30
+5/2/2025,4125,5,5,4,3,2,Emergency,825,63,5/29/2025,6,Emergency,No,Paid,,,,621.6,0
+5/2/2025,922,3,3,3,2,3,Inpatient,309,29,5/19/2025,4,Self-Referral,No,Pending,,,,236.6,0
+5/2/2025,3900,1,3,5,1,3,Inpatient,945,49,,9,Physician Referral,No,Pending,5/11/2025,5/2/2025,Semi-Private Room,716.8,30
+5/3/2025,1703,2,1,2,1,3,Emergency,152,94,5/12/2025,1,Emergency,No,Pending,,,,172.2,0
+5/3/2025,1682,2,3,2,5,2,Inpatient,376,68,,1,Emergency,No,Paid,5/4/2025,5/3/2025,General Ward,317.8,10
+5/3/2025,4488,3,3,4,3,2,Emergency,558,182,5/25/2025,5,Physician Referral,No,Pending,,,,518.0,0
+5/3/2025,1068,3,4,4,1,1,Emergency,455,164,,5,Emergency,No,Paid,5/6/2025,5/3/2025,Semi-Private Room,454.3,30
+5/3/2025,4068,3,3,5,3,2,Emergency,779,178,,8,Physician Referral,No,Paid,5/6/2025,5/3/2025,General Ward,676.9,10
+5/3/2025,789,4,5,1,2,2,Emergency,152,89,,7,Emergency,No,Paid,5/12/2025,5/3/2025,General Ward,175.7,10
+5/3/2025,2196,4,3,3,5,1,Inpatient,411,199,5/31/2025,3,Self-Referral,No,Pending,,,,427.0,0
+5/3/2025,1594,2,4,5,3,2,Emergency,801,45,5/19/2025,8,Self-Referral,No,Pending,,,,592.2,0
+5/3/2025,1209,3,2,5,5,2,Outpatient,314,119,5/11/2025,4,Self-Referral,No,Paid,,,,303.1,0
+5/3/2025,2714,4,2,4,3,1,Emergency,778,152,5/28/2025,3,Self-Referral,No,Pending,,,,651.0,0
+5/4/2025,3589,2,5,4,3,2,Emergency,716,130,5/14/2025,2,Self-Referral,Yes,Paid,,,,592.2,0
+5/4/2025,1989,5,5,1,4,1,Inpatient,190,33,,9,Self-Referral,Yes,Pending,5/5/2025,5/4/2025,Semi-Private Room,177.1,30
+5/4/2025,2029,3,3,1,5,3,Outpatient,831,70,5/26/2025,7,Self-Referral,No,Paid,,,,630.7,0
+5/4/2025,2820,4,3,4,3,3,Emergency,306,34,,5,Physician Referral,No,Paid,5/11/2025,5/4/2025,Semi-Private Room,259.0,30
+5/4/2025,488,2,2,2,4,2,Outpatient,274,147,5/16/2025,9,Physician Referral,No,Pending,,,,294.7,0
+5/4/2025,3325,3,2,1,4,3,Emergency,820,159,5/21/2025,3,Physician Referral,Yes,Pending,,,,685.3,0
+5/4/2025,3496,2,1,5,5,2,Inpatient,591,65,5/27/2025,6,Emergency,Yes,Paid,,,,459.2,0
+5/4/2025,2116,5,2,4,2,1,Outpatient,608,91,,8,Emergency,No,Pending,5/6/2025,5/4/2025,Semi-Private Room,510.3,30
+5/4/2025,2321,2,2,3,5,1,Outpatient,823,114,5/25/2025,9,Self-Referral,No,Paid,,,,655.9,0
+5/4/2025,729,2,5,3,3,1,Inpatient,509,173,,4,Self-Referral,No,Paid,5/11/2025,5/4/2025,Private Room,512.4,50
+5/5/2025,1464,5,1,2,2,3,Inpatient,156,48,6/2/2025,1,Emergency,No,Paid,,,,142.8,0
+5/5/2025,425,1,1,4,5,1,Inpatient,859,151,,8,Self-Referral,Yes,Paid,5/6/2025,5/5/2025,General Ward,714.0,10
+5/5/2025,1545,3,3,5,5,1,Inpatient,846,197,,10,Emergency,No,Paid,5/13/2025,5/5/2025,General Ward,737.1,10
+5/5/2025,583,5,3,2,5,2,Outpatient,392,44,,3,Self-Referral,Yes,Paid,5/7/2025,5/5/2025,General Ward,312.2,10
+5/5/2025,2055,5,1,5,5,2,Inpatient,461,187,,6,Self-Referral,No,Paid,5/8/2025,5/5/2025,Semi-Private Room,474.6,30
+5/5/2025,53,3,1,3,2,2,Outpatient,147,51,5/15/2025,4,Self-Referral,Yes,Paid,,,,138.6,0
+5/5/2025,1460,2,3,5,3,2,Emergency,629,119,5/19/2025,6,Emergency,Yes,Pending,,,,523.6,0
+5/5/2025,4852,4,5,3,4,1,Emergency,979,56,,3,Self-Referral,Yes,Pending,5/13/2025,5/5/2025,Semi-Private Room,745.5,30
+5/5/2025,508,3,5,1,5,2,Inpatient,981,145,5/29/2025,7,Emergency,No,Paid,,,,788.2,0
+5/5/2025,1392,5,5,3,4,3,Inpatient,463,157,,2,Self-Referral,No,Paid,5/8/2025,5/5/2025,Private Room,469.0,50
+5/6/2025,3184,2,5,3,4,3,Outpatient,975,185,5/26/2025,5,Physician Referral,No,Paid,,,,812.0,0
+5/6/2025,1280,1,3,2,4,3,Outpatient,992,119,5/14/2025,3,Physician Referral,Yes,Pending,,,,777.7,0
+5/6/2025,4328,2,4,2,5,2,Emergency,118,46,5/28/2025,5,Emergency,No,Paid,,,,114.8,0
+5/6/2025,1124,4,2,4,5,1,Outpatient,255,154,,3,Physician Referral,No,Paid,5/7/2025,5/6/2025,General Ward,293.3,10
+5/6/2025,3208,2,2,4,5,2,Inpatient,307,118,6/3/2025,9,Physician Referral,No,Paid,,,,297.5,0
+5/6/2025,774,4,2,3,5,3,Emergency,479,156,,8,Self-Referral,Yes,Pending,5/15/2025,5/6/2025,Semi-Private Room,465.5,30
+5/6/2025,454,1,2,1,1,2,Emergency,478,55,5/27/2025,2,Self-Referral,No,Pending,,,,373.1,0
+5/6/2025,1004,1,3,4,3,3,Inpatient,440,137,,8,Self-Referral,Yes,Pending,5/14/2025,5/6/2025,General Ward,410.9,10
+5/6/2025,1451,2,4,3,1,1,Outpatient,678,177,6/2/2025,8,Emergency,Yes,Paid,,,,598.5,0
+5/6/2025,2511,3,3,2,2,1,Inpatient,933,38,,10,Self-Referral,No,Paid,5/10/2025,5/6/2025,Semi-Private Room,700.7,30
+5/7/2025,4724,3,4,4,1,1,Outpatient,266,188,,3,Self-Referral,No,Pending,5/15/2025,5/7/2025,Private Room,352.8,50
+5/7/2025,4848,3,3,4,1,1,Emergency,876,74,,10,Emergency,Yes,Paid,5/12/2025,5/7/2025,General Ward,672.0,10
+5/7/2025,3621,1,1,3,1,1,Inpatient,473,103,5/19/2025,5,Self-Referral,No,Pending,,,,403.2,0
+5/7/2025,4145,4,4,3,3,2,Emergency,962,25,,2,Physician Referral,Yes,Pending,5/10/2025,5/7/2025,General Ward,697.9,10
+5/7/2025,3262,5,2,5,4,1,Emergency,88,142,5/22/2025,10,Self-Referral,Yes,Paid,,,,161.0,0
+5/7/2025,3346,2,4,5,2,2,Inpatient,934,126,,6,Emergency,Yes,Paid,5/8/2025,5/7/2025,General Ward,749.0,10
+5/7/2025,679,4,5,1,2,3,Emergency,326,107,,2,Emergency,No,Paid,5/12/2025,5/7/2025,General Ward,310.1,10
+5/7/2025,1007,5,4,4,3,3,Outpatient,262,169,,4,Physician Referral,Yes,Paid,5/13/2025,5/7/2025,General Ward,308.7,10
+5/7/2025,699,1,5,5,1,1,Inpatient,71,171,5/25/2025,3,Self-Referral,Yes,Pending,,,,169.4,0
+5/7/2025,2480,5,5,3,4,2,Outpatient,331,81,5/23/2025,1,Physician Referral,No,Pending,,,,288.4,0
+5/8/2025,1481,1,1,4,5,1,Outpatient,517,189,5/21/2025,8,Self-Referral,Yes,Pending,,,,494.2,0
+5/8/2025,4222,1,4,5,3,3,Outpatient,610,169,5/19/2025,8,Emergency,Yes,Pending,,,,545.3,0
+5/8/2025,3610,4,1,1,4,2,Inpatient,261,163,6/6/2025,1,Emergency,No,Pending,,,,296.8,0
+5/8/2025,1975,3,2,1,3,3,Outpatient,835,160,5/22/2025,6,Physician Referral,Yes,Pending,,,,696.5,0
+5/8/2025,2121,3,4,1,3,2,Inpatient,678,139,5/26/2025,1,Emergency,No,Paid,,,,571.9,0
+5/8/2025,3966,4,3,1,5,3,Outpatient,877,56,,9,Emergency,No,Pending,5/12/2025,5/8/2025,Semi-Private Room,674.1,30
+5/8/2025,3751,2,3,3,4,1,Inpatient,747,199,,1,Self-Referral,Yes,Paid,5/15/2025,5/8/2025,Semi-Private Room,683.2,30
+5/8/2025,1353,1,3,1,1,1,Outpatient,287,171,5/15/2025,3,Physician Referral,No,Paid,,,,320.6,0
+5/8/2025,1930,2,5,2,4,1,Emergency,434,144,5/24/2025,9,Physician Referral,Yes,Pending,,,,404.6,0
+5/8/2025,536,1,3,1,4,3,Outpatient,301,36,5/25/2025,1,Self-Referral,No,Pending,,,,235.9,0
+5/9/2025,1812,1,2,5,1,3,Emergency,868,35,6/7/2025,2,Self-Referral,Yes,Paid,,,,632.1,0
+5/9/2025,2408,3,4,4,5,3,Emergency,835,148,6/4/2025,4,Physician Referral,No,Paid,,,,688.1,0
+5/9/2025,2134,3,4,5,4,1,Outpatient,619,104,,7,Emergency,Yes,Pending,5/12/2025,5/9/2025,Semi-Private Room,527.1,30
+5/9/2025,4780,1,5,4,1,3,Outpatient,143,144,5/20/2025,8,Physician Referral,Yes,Pending,,,,200.9,0
+5/9/2025,818,3,5,3,3,3,Emergency,904,20,5/28/2025,1,Self-Referral,No,Paid,,,,646.8,0
+5/9/2025,3356,3,5,4,3,1,Inpatient,223,49,6/2/2025,1,Physician Referral,Yes,Pending,,,,190.4,0
+5/9/2025,4067,5,2,2,1,3,Outpatient,216,43,,5,Emergency,Yes,Pending,5/16/2025,5/9/2025,General Ward,188.3,10
+5/9/2025,4243,5,4,1,3,2,Emergency,229,65,,8,Physician Referral,No,Pending,5/10/2025,5/9/2025,General Ward,212.8,10
+5/9/2025,3249,1,1,5,4,3,Inpatient,154,21,,1,Physician Referral,No,Pending,5/16/2025,5/9/2025,Private Room,157.5,50
+5/9/2025,3759,3,5,4,1,1,Outpatient,508,162,,3,Emergency,No,Pending,5/10/2025,5/9/2025,General Ward,476.0,10
+5/10/2025,3835,5,3,5,4,2,Inpatient,880,48,5/26/2025,6,Emergency,Yes,Paid,,,,649.6,0
+5/10/2025,252,2,1,1,2,1,Emergency,864,118,,1,Emergency,Yes,Pending,5/11/2025,5/10/2025,Semi-Private Room,708.4,30
+5/10/2025,2126,1,1,3,5,1,Outpatient,850,81,,3,Emergency,Yes,Pending,5/12/2025,5/10/2025,Semi-Private Room,672.7,30
+5/10/2025,1953,1,5,1,5,1,Inpatient,686,32,,1,Self-Referral,No,Paid,5/12/2025,5/10/2025,General Ward,509.6,10
+5/10/2025,4587,2,3,3,5,2,Outpatient,161,84,,4,Physician Referral,Yes,Paid,5/14/2025,5/10/2025,General Ward,178.5,10
+5/10/2025,1054,1,5,5,1,2,Inpatient,502,64,,9,Physician Referral,Yes,Pending,5/11/2025,5/10/2025,Semi-Private Room,417.2,30
+5/10/2025,3086,3,5,3,2,1,Inpatient,754,66,6/6/2025,5,Physician Referral,Yes,Pending,,,,574.0,0
+5/10/2025,2751,5,3,3,5,3,Outpatient,937,35,,3,Physician Referral,No,Paid,5/14/2025,5/10/2025,General Ward,687.4,10
+5/10/2025,1239,4,1,3,4,2,Outpatient,129,145,,10,Physician Referral,No,Pending,5/12/2025,5/10/2025,Private Room,226.8,50
+5/10/2025,3338,5,1,3,5,1,Outpatient,425,126,,7,Self-Referral,Yes,Pending,5/14/2025,5/10/2025,Private Room,420.7,50
+5/11/2025,750,2,3,3,2,3,Emergency,917,22,6/3/2025,6,Self-Referral,No,Pending,,,,657.3,0
+5/11/2025,2047,4,1,4,4,1,Outpatient,982,123,6/5/2025,9,Physician Referral,No,Paid,,,,773.5,0
+5/11/2025,381,3,2,3,4,2,Inpatient,748,114,5/21/2025,4,Physician Referral,Yes,Pending,,,,603.4,0
+5/11/2025,4525,3,5,3,1,2,Outpatient,507,152,5/26/2025,4,Physician Referral,No,Pending,,,,461.3,0
+5/11/2025,533,5,2,1,1,3,Emergency,450,173,6/4/2025,9,Self-Referral,No,Paid,,,,436.1,0
+5/11/2025,361,1,2,1,3,2,Emergency,96,111,6/2/2025,2,Physician Referral,No,Pending,,,,144.9,0
+5/11/2025,340,1,2,1,2,1,Outpatient,709,34,5/24/2025,10,Emergency,Yes,Pending,,,,520.1,0
+5/11/2025,2339,2,4,3,4,1,Inpatient,539,169,5/29/2025,2,Self-Referral,No,Pending,,,,495.6,0
+5/11/2025,372,1,4,1,2,3,Emergency,435,56,,9,Emergency,No,Pending,5/15/2025,5/11/2025,Semi-Private Room,364.7,30
+5/11/2025,4786,3,2,4,5,3,Inpatient,369,176,,7,Emergency,Yes,Paid,5/20/2025,5/11/2025,General Ward,388.5,10
+5/12/2025,4024,4,5,5,5,3,Emergency,449,173,5/22/2025,5,Emergency,Yes,Paid,,,,435.4,0
+5/12/2025,4476,5,2,1,3,3,Emergency,134,89,,5,Self-Referral,Yes,Pending,5/21/2025,5/12/2025,Private Room,191.1,50
+5/12/2025,4085,5,2,1,4,1,Inpatient,947,158,6/8/2025,9,Emergency,Yes,Pending,,,,773.5,0
+5/12/2025,3728,5,4,4,4,1,Inpatient,423,119,,10,Physician Referral,Yes,Pending,5/13/2025,5/12/2025,Private Room,414.4,50
+5/12/2025,2409,1,2,2,3,1,Emergency,581,167,,5,Physician Referral,No,Pending,5/17/2025,5/12/2025,Private Room,558.6,50
+5/12/2025,869,4,5,2,5,1,Inpatient,456,103,5/30/2025,9,Emergency,Yes,Paid,,,,391.3,0
+5/12/2025,2169,1,5,4,4,3,Outpatient,372,110,,8,Self-Referral,No,Paid,5/19/2025,5/12/2025,Semi-Private Room,358.4,30
+5/12/2025,486,1,2,1,2,2,Outpatient,365,52,5/30/2025,6,Physician Referral,Yes,Paid,,,,291.9,0
+5/12/2025,2686,3,5,5,4,1,Emergency,495,140,5/22/2025,5,Self-Referral,No,Pending,,,,444.5,0
+5/12/2025,4315,3,2,1,5,2,Outpatient,953,49,,5,Physician Referral,Yes,Pending,5/16/2025,5/12/2025,Semi-Private Room,722.4,30
+5/13/2025,3454,1,4,4,4,3,Emergency,752,197,5/31/2025,5,Self-Referral,No,Pending,,,,664.3,0
+5/13/2025,2123,2,2,4,4,3,Inpatient,514,53,,1,Physician Referral,Yes,Paid,5/18/2025,5/13/2025,General Ward,403.9,10
+5/13/2025,859,2,1,3,1,2,Inpatient,202,152,,5,Emergency,No,Paid,5/15/2025,5/13/2025,Private Room,282.8,50
+5/13/2025,2708,2,4,4,4,3,Outpatient,113,159,6/11/2025,3,Emergency,No,Paid,,,,190.4,0
+5/13/2025,2389,1,5,3,3,2,Inpatient,812,95,5/27/2025,6,Emergency,Yes,Paid,,,,634.9,0
+5/13/2025,2316,4,5,4,3,1,Outpatient,886,94,5/22/2025,9,Self-Referral,No,Paid,,,,686.0,0
+5/13/2025,78,2,4,3,2,3,Emergency,697,71,6/4/2025,3,Emergency,No,Pending,,,,537.6,0
+5/13/2025,4774,3,1,3,4,3,Outpatient,866,70,5/21/2025,1,Self-Referral,Yes,Pending,,,,655.2,0
+5/13/2025,1902,5,4,1,2,2,Outpatient,834,168,,8,Physician Referral,No,Pending,5/16/2025,5/13/2025,Private Room,736.4,50
+5/13/2025,3830,5,3,3,5,2,Inpatient,683,77,5/25/2025,9,Physician Referral,No,Paid,,,,532.0,0
+5/14/2025,1247,1,1,2,5,2,Inpatient,220,117,,10,Self-Referral,Yes,Pending,5/21/2025,5/14/2025,Private Room,270.9,50
+5/14/2025,2320,5,4,4,1,2,Inpatient,924,144,6/6/2025,4,Emergency,No,Pending,,,,747.6,0
+5/14/2025,2020,1,3,5,1,2,Outpatient,901,112,,10,Self-Referral,Yes,Paid,5/21/2025,5/14/2025,General Ward,716.1,10
+5/14/2025,160,5,2,4,4,3,Inpatient,170,153,,5,Self-Referral,No,Paid,5/18/2025,5/14/2025,Semi-Private Room,247.1,30
+5/14/2025,2381,4,1,1,4,2,Emergency,301,196,,3,Self-Referral,No,Paid,5/15/2025,5/14/2025,Private Room,382.9,50
+5/14/2025,4261,4,2,1,2,1,Outpatient,730,56,,8,Physician Referral,No,Pending,5/15/2025,5/14/2025,General Ward,557.2,10
+5/14/2025,1733,4,3,3,2,2,Outpatient,422,157,,3,Physician Referral,No,Paid,5/18/2025,5/14/2025,Semi-Private Room,426.3,30
+5/14/2025,1047,4,5,1,4,3,Outpatient,786,75,6/1/2025,4,Physician Referral,Yes,Pending,,,,602.7,0
+5/14/2025,2548,2,5,1,4,1,Emergency,671,102,,10,Emergency,Yes,Pending,5/18/2025,5/14/2025,Semi-Private Room,562.1,30
+5/14/2025,2739,3,5,4,1,3,Emergency,929,90,5/29/2025,7,Physician Referral,No,Paid,,,,713.3,0
